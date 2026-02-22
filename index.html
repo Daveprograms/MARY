@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@300;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+
+    <header>
+        <button id="lang-toggle" class="glass-btn">
+            <span class="en">English</span>
+            <span class="de">Deutsch</span>
+        </button>
+    </header>
+
+    <main>
+        <div id="final-message-overlay" class="glass-overlay fade-in">
+            <div class="message-content glass-card">
+                <p id="tragic-message">
+                    <span class="de">Ich verstehe, was du fühlst, und ich kann gar nicht ausdrücken, wie sehr ich
+                        deine Worte schätze. Du hast dich auf eine Weise geöffnet, wie es nicht viele Menschen können,
+                        und dafür respektiere ich dich wirklich. Aber ich muss ehrlich zu dir sein – im Moment bin ich
+                        nicht an einem Punkt, an dem ich dir die Art von Liebe geben kann, die du verdienst. Es ist
+                        nicht so, dass du mir nicht wichtig bist, aber ich habe meinen eigenen Weg zu gehen und bin in
+                        diesem Moment nicht bereit für eine Beziehung. Ich hoffe, du kannst das verstehen. Ich schätze
+                        dich weiterhin und möchte niemals, dass du dich unwichtig fühlst. Vielleicht werden sich die
+                        Dinge mit der Zeit ändern, aber für den Moment möchte ich dich einfach wissen lassen, wie sehr
+                        ich dich bewundere und mich um dich sorge, von dort aus, wo ich gerade stehe.</span>
+                    <span class="en">I understand what you're feeling, and I can’t begin to express how much I
+                        appreciate your words. You’ve opened up in a way that not many people can, and I truly respect
+                        you for that. But I need to be honest with you—right now, I’m not in a place where I can offer
+                        the kind of love you deserve. It’s not that I don’t care for you, but I have my own journey to
+                        walk, and I’m not ready for a relationship at this moment. I hope you can understand that. I
+                        still value you, and I never want you to feel unimportant. Maybe in time, things will change,
+                        but for now, I just want you to know how much I admire and care for you from where I am right
+                        now.</span>
+                </p>
+                <button id="close-overlay" class="glass-btn">
+                    <span class="de">Verstanden ✨</span>
+                    <span class="en">I understand ✨</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="content-screen">
+            <section id="hero">
+                <h1 class="fade-in smaller-title">
+                    <span class="de">Hallo Mary</span>
+                    <span class="en">Hello Mary</span>
+                </h1>
+            </section>
+
+            <div class="teddy-container fade-in delay-1">
+                <!-- SVG Bear here (I'll keep it sharp!) -->
+                <svg viewBox="0 0 200 200" class="better-bear" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="65" cy="65" r="22" fill="#8B5A2B" stroke="#5D3A1B" stroke-width="2" />
+                    <circle cx="135" cy="65" r="22" fill="#8B5A2B" stroke="#5D3A1B" stroke-width="2" />
+                    <circle cx="65" cy="65" r="12" fill="#FFAFBD" />
+                    <circle cx="135" cy="65" r="12" fill="#FFAFBD" />
+                    <ellipse cx="100" cy="140" rx="45" ry="55" fill="#8B5A2B" stroke="#5D3A1B" stroke-width="2" />
+                    <ellipse cx="100" cy="145" rx="30" ry="35" fill="#A06D3B" opacity="0.5" />
+                    <circle cx="100" cy="95" r="42" fill="#8B5A2B" stroke="#5D3A1B" stroke-width="2" />
+                    <ellipse cx="100" cy="110" rx="18" ry="14" fill="#E2B18A" />
+                    <path d="M100 102 Q100 115 100 115" stroke="#111" fill="none" stroke-width="1.5" />
+                    <path d="M92 112 Q100 120 108 112" stroke="#111" fill="none" stroke-width="1.5" />
+                    <ellipse cx="100" cy="104" rx="6" ry="4" fill="#111" />
+                    <circle cx="82" cy="90" r="4" fill="#111" class="bear-eye" />
+                    <circle cx="118" cy="90" r="4" fill="#111" class="bear-eye" />
+                    <circle cx="80" cy="88" r="1.5" fill="white" opacity="0.8" />
+                    <circle cx="116" cy="88" r="1.5" fill="white" opacity="0.8" />
+                    <path d="M60 130 Q45 140 65 160" stroke="#8B5A2B" stroke-width="18" stroke-linecap="round"
+                        fill="none" />
+                    <path d="M140 130 Q155 140 135 160" stroke="#8B5A2B" stroke-width="18" stroke-linecap="round"
+                        fill="none" />
+                    <path class="glowing-heart" d="M100 160 C80 140 60 160 100 190 C140 160 120 140 100 160"
+                        fill="#E91E63" stroke="white" stroke-width="1.5" />
+                </svg>
+            </div>
+            </section>
+
+            <section id="compliments-section" class="fade-in delay-2">
+                <div class="card-height-lock">
+                    <div id="compliment-card" class="glass-card smaller-card">
+                        <p id="compliment-text">
+                            <span class="de">Klick für ein Kompliment</span>
+                            <span class="en">Click for a compliment</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="button-group">
+                    <button id="next-compliment" class="glass-btn pulse">
+                        <span class="de">Nächstes ✨</span>
+                        <span class="en">Next ✨</span>
+                    </button>
+                    <button id="send-love" class="glass-btn">
+                        <span class="de">Liebe schicken ❤️</span>
+                        <span class="en">Send Love ❤️</span>
+                    </button>
+                    <button id="show-message" class="glass-btn">
+                        <span class="de">Meine Worte 📜</span>
+                        <span class="en">My Words 📜</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <div id="love-notification" class="hidden">
+            <span class="de">Liebe an Mary gesendet! 🕊️</span>
+            <span class="en">Love sent to Mary! 🕊️</span>
+        </div>
+    </main>
+
+    <div id="particles-js"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
